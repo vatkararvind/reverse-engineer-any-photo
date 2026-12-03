@@ -1,0 +1,8 @@
+{
+  "name": "PromptCrafter AI",
+  "description": "Generate detailed AI photo prompts from reference images with customizable colors, backgrounds, angles, and tones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
